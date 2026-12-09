@@ -5,7 +5,7 @@
   "types": "index.d.ts",
   "author": "",
   "license": "ISC",
-  "description": "Reproducción de música vía DisTube con integración al panel de usuario.",
+  "description": "Reproducci\u00f3n de m\u00fasica v\u00eda DisTube con integraci\u00f3n al panel de usuario.",
   "type": "module",
   "scripts": {
     "build": "tsc -p tsconfig.json"
@@ -30,5 +30,12 @@
   },
   "peerDependencies": {
     "discord.js": "^14.21.0"
+  },
+  "overrides": {
+    "canvas": "^3.2.4",
+    "sharp": "^0.35.6",
+    "body-parser": "^1.20.9",
+    "qs": "^6.17.1",
+    "path-to-regexp": "^0.1.13"
   }
 }
