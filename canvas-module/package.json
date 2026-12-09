@@ -11,12 +11,19 @@
     "build": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "canvas": "^2.11.2",
+    "canvas": "^3.2.4",
     "gifencoder": "^2.0.1",
-    "sharp": "^0.33.4",
+    "sharp": "^0.35.6",
     "zumito-framework": "^1.13.0"
   },
   "devDependencies": {
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "canvas": "^3.2.4",
+    "body-parser": "^1.20.9",
+    "qs": "^6.17.1",
+    "path-to-regexp": "^0.1.13",
+    "sharp": "^0.35.6"
   }
 }
